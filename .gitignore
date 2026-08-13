@@ -1,0 +1,13 @@
+# Environment variables (Do not upload API keys!)
+.env
+*.env
+!.env.example
+
+# Node dependencies
+node_modules/
+package-lock.json
+
+# System files
+.DS_Store
+Thumbs.db
+*.log
